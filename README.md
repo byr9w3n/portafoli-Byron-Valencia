@@ -82,4 +82,5 @@ Para evitar conflictos visuales y adaptar el diseño a tu proyecto, ten en cuent
 * **¿El `loop` falla o da advertencias?** Asegúrate de tener suficientes elementos en tu arreglo (generalmente el doble de `slidesPerView`, es decir, mínimo 2 o 3 imágenes si muestras 1 a la vez).
 
 
-<img width="1920" height="1717" alt="image" src="https://github.com/user-attachments/assets/04d11a3c-7b71-4228-b860-1d77a34b2320" />
+<img width="1920" height="2574" alt="image" src="https://github.com/user-attachments/assets/e1ba325f-532e-45e2-845b-068962e53326" />
+
