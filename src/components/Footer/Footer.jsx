@@ -1,32 +1,25 @@
 import "./Footer.css"
+import mail from "../../assets/mail.svg"
 
 const Footer = () => {
-return (
-        <footer id="contact" className="footer">
-            <div className="footer__container">
-                <div className="footer__brand">
-                    <p className="footer__logo">Contactame</p>
+    return (
+        <footer className="container" id="contact">
+            <div className="footer">
+                <h2 className="footer__title">Contáctame</h2>
+                <div className="footer__icons">
+                    <a href="#" class="fa-brands fa-facebook"></a>
+                    <a href="#" class="fa-brands fa-square-x-twitter"></a>
+                    <a href="#" class="fa-brands fa-github"></a>
+                    <a href="#" class="fa-brands fa-square-whatsapp"></a>
                 </div>
-
-                <div className="footer__links">
-                    <h3 className="footer__subtitle">Navegación</h3>
-                    <ul className="footer__menu">
-                        <li><a href="#navbar">Inicio</a></li>
-                        <li><a href="#about">Sobre mí</a></li>
-                    </ul>
-                </div>
-
-                <div className="footer__social">
-                    <h3 className="footer__subtitle">Contacto</h3>
-                    <ul className="footer__menu">
-                        <li><a href="#" target="_blank" rel="noreferrer">GitHub</a></li>
-                        <li><a href="#" target="_blank" rel="noreferrer">LinkedIn</a></li>
-                        <li><a href="#">Email</a></li>
-                    </ul>
-                </div>
+                <p className="footer__copy">Derechos reservados &copy;</p>
             </div>
+
+            <figure className="footer__img">
+                <img src={mail} alt="contacto" className="footer__picture" />
+            </figure>
         </footer>
-    );
+    )
 }
 
 export default Footer
